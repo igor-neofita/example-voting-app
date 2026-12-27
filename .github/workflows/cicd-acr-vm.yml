@@ -68,5 +68,5 @@ jobs:
             cd ~/voting-app
             export ACR_LOGIN_SERVER=${{ secrets.ACR_LOGIN_SERVER }}
             echo "${{ secrets.ACR_PASSWORD }}" | docker login ${{ secrets.ACR_LOGIN_SERVER }} -u ${{ secrets.ACR_USERNAME }} --password-stdin
-            docker compose pull
-            docker compose up -d --remove-orphans
+            sudo docker compose pull
+            sudo docker compose up -d --remove-orphans
