@@ -1,4 +1,3 @@
-@'
 name: CI/CD to Azure ACR and VM
 
 on:
@@ -71,4 +70,3 @@ jobs:
             echo "${{ secrets.ACR_PASSWORD }}" | docker login ${{ secrets.ACR_LOGIN_SERVER }} -u ${{ secrets.ACR_USERNAME }} --password-stdin
             docker compose pull
             docker compose up -d --remove-orphans
-'@ | Set-Content -Path .github\workflows\cicd-acr-vm.yml -Encoding UTF8
